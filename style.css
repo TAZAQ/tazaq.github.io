@@ -23,6 +23,14 @@ header {
   font: 900 24px Arial, sans-serif;
   letter-spacing: -.055em;
 }
+.author {
+  margin-left: 6px;
+  padding-left: 16px;
+  border-left: 1px solid #c9c6bb;
+  font: 500 16px/1.4 system-ui, sans-serif;
+  letter-spacing: normal;
+  color: #514e49;
+}
 nav {
   padding: 3px;
   background: #e8e6df;
@@ -110,10 +118,21 @@ a:hover:not(.project), .project:hover strong, .project:focus-visible strong {
   .projects { grid-template-columns: minmax(0, 1fr) }
   header { padding: 18px 0 }
 }
+@media (max-width: 600px) {
+  .brand { display: grid; grid-template-columns: auto 1fr; row-gap: 4px }
+  .author {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 13px;
+  }
+}
 @media (max-width: 390px) {
   .brand { gap: 6px; font-size: 19px }
   .brand img { width: 28px; height: 28px }
-  header { gap: 8px; font-size: 14px }
+  .author { font-size: 12px }
+  header { gap: 8px; font-size: 14px; white-space: nowrap }
 }
 @media (max-width: 360px) {
   .code { position: static; display: inline-block }
