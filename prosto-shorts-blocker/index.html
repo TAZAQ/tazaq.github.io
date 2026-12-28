@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prosto Shorts Blocker — Hide YouTube Shorts in Chrome</title>
+  <meta name="description" content="Hide YouTube Shorts and send Shorts links to Subscriptions. Free Chrome extension with one switch, local settings and no tracking.">
+  <meta name="theme-color" content="#faf9f4">
+  <link rel="canonical" href="https://tazaq.github.io/prosto-shorts-blocker/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tazaq.github.io/prosto-shorts-blocker/">
+  <meta property="og:title" content="Prosto Shorts Blocker">
+  <meta property="og:description" content="YouTube without Shorts. One switch for your Chrome browser.">
+  <meta property="og:image" content="https://tazaq.github.io/prosto-shorts-blocker/cover.png">
+  <meta property="og:image:alt" content="Prosto Shorts Blocker and its Block Shorts switch">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="mark.svg" width="38" height="38" alt="">Prosto Shorts Blocker</a>
+    <nav aria-label="Main">
+      <a href="#install">How to install</a>
+      <a href="privacy/">Privacy</a>
+      <a href="https://github.com/TAZAQ/prosto-shorts-blocker">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div class="copy">
+        <p class="eyebrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="10.5"/><circle cx="12" cy="12" r="4.3"/>
+            <path d="M12 7.7h9.5M8.25 14.15l-4.7-8.2M15.75 14.15l-4.7 8.2"/>
+          </svg>
+          Chrome extension <span>·</span> Free and open source
+        </p>
+        <h1 id="headline">YouTube<br>without <span>Shorts<svg viewBox="0 0 300 26" preserveAspectRatio="none" aria-hidden="true"><path d="M5 19Q112 -3 294 11L285 21Q174 10 4 25Z"/></svg></span>.</h1>
+        <p class="lead">Hide Shorts in your feed, search results and sidebar. Open a Shorts link and go straight to your Subscriptions.</p>
+        <div class="actions">
+          <a class="download" href="https://github.com/TAZAQ/prosto-shorts-blocker/releases/latest/download/prosto-shorts-blocker.zip">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+            Download ZIP
+          </a>
+          <a class="guide" href="#install">Install guide <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="demo" role="group" aria-label="Interactive preview">
+        <div class="backdrop"></div>
+        <div class="browser" aria-hidden="true">
+          <div class="bar"><i></i><i></i><i></i><b></b><img src="mark.svg" alt="" width="24" height="24"></div>
+          <div class="feed">
+            <div class="shorts"><strong>Shorts</strong><div><i></i><i></i><i></i><i></i><i></i></div></div>
+            <img src="feed.svg" width="480" height="356" alt="">
+          </div>
+        </div>
+        <div class="popup">
+          <div><img src="mark.svg" width="25" height="25" alt="">Prosto Shorts Blocker</div>
+          <label>Block Shorts<input type="checkbox" role="switch" aria-label="Block Shorts in this preview" aria-describedby="hint" checked></label>
+          <p aria-live="polite">
+            <span class="on">Shorts are hidden. Shorts links open your Subscriptions feed.</span>
+            <span class="off">Shorts are visible. Open the link again to watch a Short.</span>
+          </p>
+        </div>
+        <span class="try" id="hint">Try the switch
+          <svg aria-hidden="true" viewBox="0 0 82 48"><path d="M3 9C20 39 61 47 77 5M63 11l15-8 1 17"/></svg>
+        </span>
+      </div>
+    </section>
+    <section class="install" id="install" aria-labelledby="install-title">
+      <h2 id="install-title">Install in Chrome</h2>
+      <ol>
+        <li><h3>Unzip the download</h3><p>Extract the <a href="https://github.com/TAZAQ/prosto-shorts-blocker/releases/latest/download/prosto-shorts-blocker.zip">release ZIP</a> into a folder you can keep. Chrome will load the extension from there.</p></li>
+        <li><h3>Open Extensions</h3><p>Enter <code>chrome://extensions</code> in the address bar and turn on <strong>Developer mode</strong>.</p></li>
+        <li><h3>Load the folder</h3><p>Click <strong>Load unpacked</strong>. Select the folder with <code>manifest.json</code> and refresh your YouTube tabs.</p></li>
+      </ol>
+    </section>
+    <section class="questions" aria-labelledby="questions-title">
+      <h2 id="questions-title">Good to know</h2>
+      <div>
+        <details><summary>What if I want to watch one Short?</summary><p>Open Prosto Shorts Blocker in the Chrome toolbar. Turn off <strong>Block Shorts</strong> and reopen the original link. Turn it back on when you’re done. The switch applies to all your YouTube tabs.</p></details>
+        <details><summary>What does the extension save?</summary><p>Just the switch position, in this Chrome profile. The extension has no analytics or tracking. <a href="privacy/">Read the privacy policy</a>.</p></details>
+        <details><summary>How do I update it?</summary><p>Download the <a href="https://github.com/TAZAQ/prosto-shorts-blocker/releases/latest">latest release</a>, extract it into the same folder and click Reload on the extension card at <code>chrome://extensions</code>.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="/">Made by TAZAQ <span aria-hidden="true">↗</span></a>
+    <a href="privacy/">Privacy policy</a>
+    <a href="https://github.com/TAZAQ/prosto-shorts-blocker/issues">Report an issue <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

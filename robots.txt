@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://tazaq.github.io/sitemap.xml
 Sitemap: https://tazaq.github.io/manga-ui/sitemap.xml
 Sitemap: https://tazaq.github.io/prosto-player/sitemap.xml
+Sitemap: https://tazaq.github.io/prosto-shorts-blocker/sitemap.xml
